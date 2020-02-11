@@ -13,3 +13,9 @@ Integration with Redis database, based on memory and non-relational MongoDB data
 [GitHub](https://github.com/hedwig-project)
 
 [Domus data repository (state-driven)](https://github.com/vthayashi/domus)
+
+[Capstone Project Document](https://github.com/vthayashi/OKIoT/blob/master/capstone/hedwig_monografia.pdf)
+
+[Poster](https://github.com/vthayashi/OKIoT/blob/master/capstone/hedwig_poster.pdf)
+
+[Press Release](https://github.com/vthayashi/OKIoT/blob/master/capstone/hedwig_pressrelease.pdf)
