@@ -1,5 +1,3 @@
-# Timeline
-
 In the projects described below Victor Hayashi, Reginaldo Arakaki and Fabio Hayashi were responsible for the specification of business drivers, functional and non-functional requirements and restrictions, architecture, implementation and integration / coordination between the various modules (for example, Internet modules of Things-IoT, Artificial Intelligence-AI, as well as conversational interfaces). Software Engineering methods, like non-functional requirements for fault tolerance, availability and response time combined with agile methods of innovation and value creation (e.g. Osterwalder and Design Thinking) were used in the various projects, and used later in co-orientation to undergraduate capstone projects guidance.
 
 <img src="https://github.com/vthayashi/OKIoT/blob/master/img/timeline.PNG" alt="OKIoT Projects Timeline" width="600"/>
