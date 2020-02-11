@@ -12,7 +12,7 @@ With an increasingly elderly world population, this work is concerned with using
 Two days were covered: one focused on TV, representing entertainment; and one focused on medicine, representing health. For an intuitive user interface, an application and a smart speaker were created.
 
 USP Polytechnic School
-computer engineering
+Computer Engineering
 Capstone Project 2019
 
 Students: Douglas Mitsuo, Everaldo Galiano and Vinicius Garcia
@@ -20,3 +20,12 @@ Students: Douglas Mitsuo, Everaldo Galiano and Vinicius Garcia
 Advisor: Reginaldo Arakaki
 
 Co-advisor: Victor Hayashi
+
+## Video
+[![](https://img.youtube.com/vi/0x-Bpccn6J8/maxresdefault.jpg)](https://www.youtube.com/watch?v=0x-Bpccn6J8)
+
+[Capstone Project Document](https://github.com/vthayashi/OKIoT/blob/master/capstone/elderly_monografia.pdf)
+
+[Poster](https://github.com/vthayashi/OKIoT/blob/master/capstone/elderly_poster.pdf)
+
+[Press Release](https://github.com/vthayashi/OKIoT/blob/master/capstone/elderly_pressrelease.pdf)
