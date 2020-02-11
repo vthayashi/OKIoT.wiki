@@ -16,6 +16,8 @@ In the projects described below Victor Hayashi, Reginaldo Arakaki and Fabio Haya
 
 * Thermal Confort (IFSP, 2019-2020)
 
+* Shared Garage (PUC-SP, 2019)
+
 * Pervassive Computing and Automation (2018-2019)
 
 * Hedwig: a fault tolerant smart home (POLI-USP, 2017)
