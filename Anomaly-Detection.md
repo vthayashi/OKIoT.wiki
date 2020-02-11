@@ -21,3 +21,12 @@ Students: Hugo Su and Victor Barreira
 Advisor: Reginaldo Arakaki
 
 Co-advisor: Victor Hayashi
+
+## Video
+[![](https://img.youtube.com/vi/bG4g-Au4pkQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=bG4g-Au4pkQ)
+
+[Capstone Project Document](https://github.com/vthayashi/OKIoT/blob/master/capstone/anomaly_monografia.pdf)
+
+[Poster](https://github.com/vthayashi/OKIoT/blob/master/capstone/anomaly_poster.pdf)
+
+[Press Release](https://github.com/vthayashi/OKIoT/blob/master/capstone/elderly_pressrelease.pdf)
