@@ -1,6 +1,4 @@
-**Capstone Project, POLI-USP, 2019, 2 students**
-
-Voice assistant integrated with IoT devices for real-time monitoring and control, with suggestions from prediction algorithms. It was the winning project of the EDP University Challenge 2019 global final in Portugal, a university competition involving Portugal, Spain and Brazil.
+Voice assistant integrated with IoT devices for real-time monitoring and control, with suggestions from prediction algorithms. It was the [winning project of the EDP University Challenge 2019 global final in Portugal](https://jornal.usp.br/institucional/projeto-de-alunos-da-poli-vence-concurso-promovido-pela-empresa-edp/), an university competition involving Portugal, Spain and Brazil.
 
 ![](https://github.com/vthayashi/OKIoT/blob/master/img/energia.PNG)
 
@@ -22,3 +20,12 @@ Students: Fabio Saito and Tiago Fujii
 Advisor: Reginaldo Arakaki
 
 Co-advisor: Victor Hayashi
+
+## Video
+[![](https://img.youtube.com/vi/B65b-AJyR8g/hqdefault.jpg)](https://www.youtube.com/watch?v=B65b-AJyR8g)
+
+[Capstone Project Document](https://github.com/vthayashi/OKIoT/blob/master/capstone/energy_monografia.pdf)
+
+[Poster](https://github.com/vthayashi/OKIoT/blob/master/capstone/energy_poster.pdf)
+
+[Press Release](https://github.com/vthayashi/OKIoT/blob/master/capstone/energy_pressrelease.pdf)
